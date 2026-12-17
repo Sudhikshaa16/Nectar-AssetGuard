@@ -253,7 +253,7 @@ The application initializes the database and seed data according to its configur
 FastAPI provides interactive API documentation.
 
 - **Swagger UI:** http://localhost:8000/docs
-- **ReDoc:** http://localhost:8000/redoc
+
 
 ### Frontend Setup and Startup
 
