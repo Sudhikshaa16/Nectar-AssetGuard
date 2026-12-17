@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-12-15T09:12:21.767741+00:00",
+  "is_synthetic": true,
+  "disclaimer": "Synthetic dataset generated for academic/assessment demonstration; not validated real-world failure distributions.",
+  "total_rows": 6480,
+  "unique_assets": 90,
+  "asset_types": {
+    "Chiller": 1296,
+    "Water Pump": 1296,
+    "Generator": 1296,
+    "Air Handling Unit": 1296,
+    "Elevator": 1296
+  },
+  "patterns": {
+    "healthy": 2160,
+    "degrading": 2160,
+    "critical": 2160
+  },
+  "failure_label_distribution": {
+    "0": 4219,
+    "1": 2261
+  },
+  "sensor_summary_stats": {
+    "temperature": {
+      "count": 6480.0,
+      "mean": 51.631,
+      "std": 29.028,
+      "min": 8.46,
+      "25%": 24.37,
+      "50%": 45.565,
+      "75%": 77.652,
+      "max": 122.74
+    },
+    "vibration": {
+      "count": 6480.0,
+      "mean": 3.648,
+      "std": 2.296,
+      "min": 0.72,
+      "25%": 1.59,
+      "50%": 2.89,
+      "75%": 5.4,
+      "max": 10.4
+    },
+    "pressure": {
+      "count": 6480.0,
+      "mean": 5.248,
+      "std": 2.492,
+      "min": 0.88,
+      "25%": 3.34,
+      "50%": 4.71,
+      "75%": 7.222,
+      "max": 11.2
+    },
+    "power_draw": {
+      "count": 6480.0,
+      "mean": 59.049,
+      "std": 57.946,
+      "min": 8.27,
+      "25%": 14.45,
+      "50%": 26.815,
+      "75%": 100.71,
+      "max": 243.67
+    },
+    "runtime_hours": {
+      "count": 6480.0,
+      "mean": 9605.628,
+      "std": 4968.818,
+      "min": 1837.0,
+      "25%": 5267.875,
+      "50%": 9265.75,
+      "75%": 14409.625,
+      "max": 17863.5
+    },
+    "rul_hours": {
+      "count": 6480.0,
+      "mean": 151.985,
+      "std": 186.754,
+      "min": 0.0,
+      "25%": 18.205,
+      "50%": 32.44,
+      "75%": 356.62,
+      "max": 535.71
+    }
+  }
+}

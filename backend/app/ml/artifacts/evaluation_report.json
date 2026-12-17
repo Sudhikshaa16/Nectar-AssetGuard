@@ -1,0 +1,81 @@
+{
+  "model_version": "rf-assetguard-v1.0",
+  "trained_at": "2026-12-15T09:12:24.926880+00:00",
+  "prediction_horizon_hours": 24,
+  "split_strategy": "GroupShuffleSplit by asset_id (prevents temporal and asset leakage)",
+  "classifier_metrics": {
+    "accuracy": 0.928,
+    "precision": 0.8714,
+    "recall": 0.9648,
+    "f1_score": 0.9157,
+    "roc_auc": 0.9843,
+    "confusion_matrix": {
+      "labels": [
+        "No Failure (0)",
+        "Failure Within Horizon (1)"
+      ],
+      "matrix": [
+        [
+          864,
+          93
+        ],
+        [
+          23,
+          630
+        ]
+      ]
+    },
+    "test_samples": 1610,
+    "train_samples": 4690,
+    "train_assets": 67,
+    "test_assets": 23
+  },
+  "rul_regressor_metrics": {
+    "mae_hours": 13.39,
+    "r2_score": 0.9301,
+    "target_cap_hours": 300.0
+  },
+  "top_global_importances": [
+    {
+      "feature": "vib_dev_ratio",
+      "importance": 0.1543
+    },
+    {
+      "feature": "temp_dev_ratio",
+      "importance": 0.1531
+    },
+    {
+      "feature": "power_dev_ratio",
+      "importance": 0.1308
+    },
+    {
+      "feature": "pres_dev_ratio",
+      "importance": 0.1083
+    },
+    {
+      "feature": "vib_roll_max",
+      "importance": 0.0716
+    },
+    {
+      "feature": "vib_roll_mean",
+      "importance": 0.0669
+    },
+    {
+      "feature": "vibration",
+      "importance": 0.0536
+    },
+    {
+      "feature": "runtime_hours",
+      "importance": 0.037
+    },
+    {
+      "feature": "pressure",
+      "importance": 0.027
+    },
+    {
+      "feature": "power_roll_max",
+      "importance": 0.0249
+    }
+  ],
+  "probability_disclaimer": "Predicted probabilities are Random Forest model estimates derived from synthetic data, not guaranteed real-world failure probabilities."
+}
